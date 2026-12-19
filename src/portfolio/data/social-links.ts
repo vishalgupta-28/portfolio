@@ -1,6 +1,6 @@
 export const SOCIAL_LINKS = [
   {
-    icon: "https://stealth.blr1.digitaloceanspaces.com/assest/socials/x",
+    icon: "/icons/x.svg",
     title: "X (formerly Twitter)",
     description: "@vishal_guptax",
     href: "https://x.com/vishal_guptax",
@@ -12,7 +12,7 @@ export const SOCIAL_LINKS = [
     href: "https://github.com/vishalgupta-28",
   },
   {
-    icon: "https://stealth.blr1.digitaloceanspaces.com/assest/socials/linkedin",
+    icon: "/icons/linkedin.svg",
     title: "LinkedIn",
     description: "vishal-gupta-9baaa1265",
     href: "https://www.linkedin.com/in/vishal-gupta-9baaa1265/",
