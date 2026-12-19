@@ -10,8 +10,8 @@ export const EXPERIENCES: Experience[] = [
         id: "tws-fullstack-2024",
         title: "Full Stack Developer",
         employmentPeriod: {
-          start: "08.2024",
-          end: "01.2026",
+          start: "04.2026",
+          end: "11.2026",
         },
         employmentType: "Internship",
         icon: "code",
@@ -40,14 +40,14 @@ export const EXPERIENCES: Experience[] = [
   },
   {
     id: "makunaiglobal",
-    companyName: "Makunai Global",
+    companyName: "MAKUNAI GLOBAL TECHNOLOGIES",
     positions: [
       {
         id: "makunai-sde-2024",
         title: "SDE Intern",
         employmentPeriod: {
-          start: "03.2024",
-          end: "04.2024",
+          start: "12.2025",
+          end: "02.2026",
         },
         employmentType: "Internship",
         icon: "code",

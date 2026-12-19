@@ -5,7 +5,6 @@ import { ProfileHeader } from "@/components/profile-header";
 import { Overview } from "@/components/overview";
 import { SocialLinks } from "@/components/social-links";
 import { About } from "@/components/about";
-import { GitHubContributions } from "@/components/github-contributions";
 import { TeckStack } from "@/components/teck-stack";
 import { Experiences } from "@/components/experiences";
 import { Projects } from "@/components/projects";
@@ -45,7 +44,6 @@ export default function Page() {
 
                 <Projects />
                 <Separator />
-                <GitHubContributions />
                 <Separator />
                 <SocialLinks />
                 <Separator />
