@@ -15,7 +15,7 @@ export const USER = {
   ],
   address: "India",
   phoneNumber: "KzkxLTYzOTY0NjkxMTA=",
-  email: "d29ya2ZvcnZpc2hhbGd1cHRhLjI4QGdtYWlsLmNvbQ==",
+  email: "dmlzaGFsMjh4N0BnbWFpbC5jb20=",
   website: "https://github.com/vishalgupta-28",
   jobTitle: "Full Stack Developer",
   jobs: [
@@ -35,13 +35,12 @@ export const USER = {
 - **Full Stack Developer** specializing in **node.js**, **Next.js**, **TypeScript**, and **microservices architecture**.
 - Experienced in building **high-performance, scalable systems** with message queues (RabbitMQ), vector databases, and cloud infrastructure (AWS).
 - Skilled in **LangChain**, **RAG pipelines**, and AI-powered applications with real-time capabilities.
-- Creator of [G-Drive-Backend](https://github.com/vishalgupta-28/G-Drive-Backend): A robust, highly scalable, and production-ready backend infrastructure for a cloud storage platform (Google Drive clone).
-- Built [Monitoring Platform](https://monitoring-platform-one.vercel.app/services): A comprehensive monitoring platform for real-time tracking of server metrics, application performance, and system health.
+- Built [PayFlow – Payments Backend](https://payflow-frontend-nine.vercel.app): Go microservices payments system with Google/GitHub OAuth, saga hold→capture transfers and a double-entry ledger. [GitHub](https://github.com/vishalgupta-28/payments-backend)
 - Developed [Cluely](https://github.com/vishalgupta-28/cluely): A RAG-powered conversational AI platform with real-time streaming and hybrid search.
 - Crafted [Depo](https://github.com/vishalgupta-28/depo): A legal-tech platform using **LangGraph AI agents** for deposition question generation with live audio diarization.
 - Pursuing **B.Tech in Computer Science** at Dr. A.P.J. Abdul Kalam Technical University.
 `,
-  avatar: "https://stealth.blr1.digitaloceanspaces.com/assest/ChatGPT%20Image%20Dec%2023,%202025,%2010_45_13%20PM.png",
+  avatar: "/Images/vishal-gupta.png",
   ogImage: "/Images/og.png",
   namePronunciationUrl: "https://embed.howtopronounce.com/classic/en/Vishal%20Gupta/43564045",
   timeZone: "Asia/Kolkata",
@@ -53,5 +52,5 @@ export const USER = {
     "vishalgupta_28",
   ],
   dateCreated: "2025-12-23",
-  resume: "https://drive.google.com/file/d/10zIvG5PLlT44-cGUclhOKrdiHMVZVsJO/view?usp=sharing",
+  resume: "/Vishal-Gupta-Resume.pdf",
 } satisfies User;

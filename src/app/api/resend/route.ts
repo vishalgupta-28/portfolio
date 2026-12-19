@@ -85,7 +85,7 @@ export async function POST(request: NextRequest) {
 
         const { data, error } = await resend.emails.send({
             from: "UserAccess Contact <contact@useraccess.live>",
-            to: ["workforvishalgupta.28@gmail.com"],
+            to: ["vishal28x7@gmail.com"],
             replyTo: email,
             subject: `New Contact Form Submission from ${fullName}`,
             html: `

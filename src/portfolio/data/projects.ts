@@ -1,37 +1,37 @@
 import type { Project } from "../types/projects";
 
 export const PROJECTS: Project[] = [
-  {
-    id: "g-drive",
-    title: "G-Drive",
+    {
+    id: "payments-backend",
+    title: "PayFlow – Payments Backend",
     period: {
-      start: "01.2025",
+      start: "12.2026",
     },
-    link: "https://g-drive-frontend-six.vercel.app/auth",
-    github: "https://github.com/vishalgupta-28/G-Drive-Backend",
+    link: "https://payflow-frontend-nine.vercel.app",
+    github: "https://github.com/vishalgupta-28/payments-backend",
     skills: [
-      "node.js",
-      "typescript",
-      "RabbitMQ",
-      "Redis",
-      "Drizzle ORM",
-      "Next.js",
+      "Go",
+      "Microservices",
       "PostgreSQL",
+      "Redis",
+      "NATS JetStream",
+      "gRPC",
+      "OAuth",
+      "Docker",
     ],
-    description: `A robust, highly scalable, and production-ready backend infrastructure for a cloud storage platform (Google Drive clone).
+    description: `Live Go microservices payments backend (gateway, auth, wallet, transfer, notification, webhook) with PostgreSQL per service, Redis and NATS JetStream, deployed on Render with a Vercel frontend.
 
 **Features:**
 
-- Robust Authentication: Implements Passport.js with Google OAuth2.0 integration for seamless and secure user sign-ins. 
-- Background Task Processing: Integrates RabbitMQ via amqplib for executing decoupled, asynchronous background jobs (like video transcoding and image processing) through a dedicated worker process.
-- High-Performance Caching: Employs Redis (ioredis) for session management, fast data retrieval, and caching mechanisms.
-- Secure Sharing Mechanics: Includes a dedicated FileShareRepository to handle granular access control and public/private link sharing.
-- Built-in Security & Monitoring: Incorporates helmet for HTTP header security, cors for cross-origin management, and a dedicated /health endpoint for uptime monitoring`,
+- Real Google/GitHub OAuth sign-in with EdDSA JWT access tokens (15-min TTL) and rotating refresh tokens
+- Wallet transfers via saga pattern: hold -> capture/release, with balanced double-entry ledger entries
+- Idempotency keys prevent double-charging on retries; fraud velocity limits (5 transfers/10 min)
+- Receiver-side balance and You vs receiver graph; debugged live deployment, OAuth and returning-user wallet issues`,
     isPinned: true,
     media: {
       type: "image",
       url: "/Images/carter.png",
-      alt: "Carter - Microservices Platform",
+      alt: "PayFlow - Microservices Payments Backend",
     },
   },
   {
@@ -63,41 +63,6 @@ export const PROJECTS: Project[] = [
       type: "image",
       url: "/Images/depo.png",
       alt: "Depo - Legal-tech for depositions",
-    },
-  },
-  {
-    id: "monitoring-platform",
-    title: "Monitoring Platform",
-    period: {
-      start: "12.2024",
-    },
-    link: "https://monitoring-platform-one.vercel.app/services",
-    github: "https://github.com/vishalgupta-28/monitoring-platform",
-    skills: [
-      "Python",
-      "FastAPI",
-      "Redis",
-      "Apache Kafka",
-      "Docker",
-      "Nginx",
-      "Next.js",
-    ],
-    description: `High-performance monitoring platform for real-time tracking of server metrics, application performance, and system health.
-
-**Features:**
-
-- Agent: A lightweight Python script that runs on target hosts to collect system and application metrics.
-- Kafka: Acts as a high-throughput buffer for incoming telemetry data (metrics, logs, traces).
-- Collector Worker: Consumes data from Kafka and persists it to PostgreSQL.
-- API (FastAPI): Serves as the central gateway for the frontend and management operations.
-- Alert Dispatcher: Monitors metric thresholds via RabbitMQ queues and sends notifications.
-- Frontend (Next.js): Provides a real-time visualization dashboard using WebSockets.`,
-
-    isPinned: true,
-    media: {
-      type: "image",
-      url: "/Images/useraccess.png",
-      alt: "UserAccess - Accessibility Widget",
     },
   },
   {

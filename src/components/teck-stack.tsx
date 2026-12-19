@@ -70,7 +70,7 @@ export function TeckStack() {
                         }
                       >
                         <Image
-                          src={`https://stealth.blr1.digitaloceanspaces.com/assest/stack/${tech.key}`}
+                          src={`/icons/${tech.key}.png`}
                           alt={`${tech.title} icon`}
                           width={48}
                           height={48}

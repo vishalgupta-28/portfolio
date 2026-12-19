@@ -1,67 +1,27 @@
 import type { TechStack } from "../types/tech-stack";
 
 export const TECH_STACK: TechStack[] = [
-
-  {
-    key: "typescript",
-    title: "TypeScript",
-    href: "https://www.typescriptlang.org/",
-    categories: ["Language"],
-  },
-  {
-    key: "js",
-    title: "JavaScript",
-    href: "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
-    categories: ["Language"],
-  },
-  {
-    key: "python",
-    title: "Python",
-    href: "https://www.python.org/",
-    categories: ["Language"],
-  },
-  {
-    key: "nodejs",
-    title: "Node.js",
-    href: "https://nodejs.org/",
-    categories: ["Runtime Environment"],
-  },
-  {
-    key: "mysql",
-    title: "MySQL",
-    href: "https://www.mysql.com/",
-    categories: ["Database"],
-  },
-  {
-    key: "react",
-    title: "React",
-    href: "https://react.dev/",
-    categories: ["Library", "UI Library"],
-  },
-  {
-    key: "nextjs",
-    title: "Next.js",
-    href: "https://nextjs.org/",
-    categories: ["Framework"],
-  },
-  {
-    key: "docker",
-    title: "Docker",
-    href: "https://www.docker.com/",
-    categories: ["Containerization"],
-  },
-
-  {
-    key: "redis",
-    title: "Redis",
-    href: "https://redis.io/",
-    categories: ["Database"],
-  },
-  {
-    key: "rabbitmq",
-    title: "rabbitmq",
-    href: "https://www.rabbitmq.com/",
-    categories: ["Tools", "Design"],
-  },
-
+  { key: "javascript", title: "JavaScript", href: "https://developer.mozilla.org/en-US/docs/Web/JavaScript", categories: ["Language"] },
+  { key: "typescript", title: "TypeScript", href: "https://www.typescriptlang.org/", categories: ["Language"] },
+  { key: "go", title: "Go", href: "https://go.dev/", categories: ["Language"] },
+  { key: "python", title: "Python", href: "https://www.python.org/", categories: ["Language"] },
+  { key: "react", title: "React", href: "https://react.dev/", categories: ["Library", "UI Library"] },
+  { key: "nextdotjs", title: "Next.js", href: "https://nextjs.org/", categories: ["Framework"] },
+  { key: "tailwindcss", title: "Tailwind CSS", href: "https://tailwindcss.com/", categories: ["Library", "UI Library"] },
+  { key: "redux", title: "Redux", href: "https://redux.js.org/", categories: ["Library"] },
+  { key: "nodedotjs", title: "Node.js", href: "https://nodejs.org/", categories: ["Runtime Environment"] },
+  { key: "express", title: "Express", href: "https://expressjs.com/", categories: ["Framework"] },
+  { key: "fastapi", title: "FastAPI", href: "https://fastapi.tiangolo.com/", categories: ["Framework"] },
+  { key: "langchain", title: "LangChain", href: "https://www.langchain.com/", categories: ["Library"] },
+  { key: "postgresql", title: "PostgreSQL", href: "https://www.postgresql.org/", categories: ["Database"] },
+  { key: "mongodb", title: "MongoDB", href: "https://www.mongodb.com/", categories: ["Database"] },
+  { key: "redis", title: "Redis", href: "https://redis.io/", categories: ["Database"] },
+  { key: "prisma", title: "Prisma", href: "https://www.prisma.io/", categories: ["Tools"] },
+  { key: "rabbitmq", title: "RabbitMQ", href: "https://www.rabbitmq.com/", categories: ["Tools"] },
+  { key: "apachekafka", title: "Apache Kafka", href: "https://kafka.apache.org/", categories: ["Tools"] },
+  { key: "docker", title: "Docker", href: "https://www.docker.com/", categories: ["Containerization"] },
+  { key: "nginx", title: "Nginx", href: "https://nginx.org/", categories: ["Tools"] },
+  { key: "git", title: "Git", href: "https://git-scm.com/", categories: ["Tools"] },
+  { key: "github", title: "GitHub", href: "https://github.com/", categories: ["Tools"] },
+  { key: "githubactions", title: "GitHub Actions", href: "https://github.com/features/actions", categories: ["Tools"] },
 ];

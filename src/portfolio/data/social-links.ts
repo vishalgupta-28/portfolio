@@ -6,7 +6,7 @@ export const SOCIAL_LINKS = [
     href: "https://x.com/vishal_guptax",
   },
   {
-    icon: "https://stealth.blr1.digitaloceanspaces.com/assest/socials/github",
+    icon: "/icons/github.png",
     title: "GitHub",
     description: "vishalgupta-28",
     href: "https://github.com/vishalgupta-28",
@@ -18,9 +18,9 @@ export const SOCIAL_LINKS = [
     href: "https://www.linkedin.com/in/vishal-gupta-9baaa1265/",
   },
   {
-    icon: "https://stealth.blr1.digitaloceanspaces.com/assest/socials/leetcode",
-    title: "LeetCode",
-    description: "@vishalgupta_28",
-    href: "https://leetcode.com/u/vishalgupta_28/",
-  }
+    icon: "/icons/gmail.png",
+    title: "Email",
+    description: "vishal28x7@gmail.com",
+    href: "mailto:vishal28x7@gmail.com",
+  },
 ];
